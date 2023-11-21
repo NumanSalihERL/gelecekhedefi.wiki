@@ -1,2 +1,3 @@
-Welcome to the gelecekhedefi wiki!
+Numan Salih EREL
+
 Yazılım mühendisliği bölümünü seçtim çünkü küçüklükten gelen bir oyun ilgim var ve bu ilgi zamanla oyunu sadece oynamak değil oyunun arka tarafında oynayıcının görmediği şeyleri merak etmeye dönüştü. Araştırmalarım sonucu oyunun arka tarafı tamamen kodlama bir harf yada sayı dizisi algoritması olduğunu gördüm. Tabi ki sadece grafik tasarımıda var ama grafik kısmı oyunun gözüken tarafı. Ve oyun tasarımı ya da geliştirmek istiyorum. Hedef olarak kendi oyunumu yapmak istiyorum. 
